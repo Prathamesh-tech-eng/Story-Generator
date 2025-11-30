@@ -1,0 +1,12 @@
+api:
+  openai_key: ${OPENAI_API_KEY}
+  youtube_key: ${YOUTUBE_API_KEY}
+  
+generation:
+  default_duration: 15
+  fallback_model: "gpt-4.1-mini"
+  max_retries: 3
+  
+ui:
+  theme: "light"
+  language: "marathi"
